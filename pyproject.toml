@@ -1,0 +1,28 @@
+[tool.poetry]
+name = "restaurant-review-system"
+version = "0.1.0"
+description = ""
+authors = ["Soham Kolapkar <soham.kolapkar@coditas.com>"]
+readme = "README.md"
+packages = [{ include = "app" }]
+
+[tool.poetry.dependencies]
+python = ">=3.13,<3.14"
+
+fastapi = "^0.120.3"
+uvicorn = "^0.38.0"
+pydantic = {extras = ["email"], version = "^2.12.3"}
+pydantic-settings = "^2.11.0"
+sqlalchemy = "^2.0.44"
+psycopg2 = "^2.9.11"
+alembic = "^1.17.1"
+passlib = {extras = ["argon2"], version = "^1.7.4"}
+python-dotenv = "^1.0.1"
+pyjwt = "^2.10.1"
+
+[tool.poetry.dev-dependencies]
+pytest = "*"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
